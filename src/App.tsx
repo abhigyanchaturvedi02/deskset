@@ -27,7 +27,7 @@ export function App() {
         <ThemeToggle />
       </header>
       <main id="main">{tool ? <Page tool={tool} /> : <Home missing={slug !== ""} />}</main>
-      <footer className="no-print"><p>Everything runs in your browser. Nothing you type or open is uploaded.</p><p>Made by <a href="https://abhigyanchaturvedi.vercel.app">Abhigyan Chaturvedi</a></p></footer>
+      <footer className="no-print"><p>Everything runs in your browser. Nothing you type or open is uploaded.</p><p><a href="/deskset/privacy/">Privacy</a> · Made by <a href="https://abhigyanchaturvedi.vercel.app">Abhigyan Chaturvedi</a></p></footer>
     </>
   );
 }
